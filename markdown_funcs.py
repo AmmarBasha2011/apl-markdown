@@ -365,7 +365,6 @@ MARKDOWN_FUNCS = {
     "ماركداون_ينلينيباتيرنس_ديليميتير_بروسيسور_ريسيت": "markdown.inlinepatterns.DelimiterProcessor.reset",
     "ماركداون_ينلينيباتيرنس_ديليميتير_بروسيسور_سيرتش": "markdown.inlinepatterns.DelimiterProcessor.search",
     "ماركداون_ينلينيباتيرنس_ديليميتير_بروسيسور_هاندل_طابق": "markdown.inlinepatterns.DelimiterProcessor.handleMatch",
-    "ماركداون_ينلينيباتيرنس_ديليميتير_بروسيسور_ينكريمينت_التالي_بوسيتيون": "markdown.inlinepatterns.DelimiterProcessor.increment_next_position",
     "ماركداون_ينلينيباتيرنس_ديليميتير_ريسيت": "markdown.inlinepatterns.Delimiter.reset",
     "ماركداون_ينلينيباتيرنس_ريفيرينك_ينلين_بروسيسور": "markdown.inlinepatterns.ReferenceInlineProcessor",
     "ماركداون_ينلينيباتيرنس_ريفيرينك_ينلين_بروسيسور_ماك_تاج": "markdown.inlinepatterns.ReferenceInlineProcessor.makeTag",
