@@ -24,7 +24,7 @@ pip install markdown
 
 ## الكلمات اللي بتضيفها
 
-**454 عنصراً عربياً** (الدوال: 395، الثوابت: 59).
+**453 عنصراً عربياً** (الدوال: 394، الثوابت: 59).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -384,7 +384,6 @@ pip install markdown
 | `ماركداون_ينلينيباتيرنس_ديليميتير_بروسيسور_ريسيت` | `markdown.inlinepatterns.DelimiterProcessor.reset` | دالة |
 | `ماركداون_ينلينيباتيرنس_ديليميتير_بروسيسور_سيرتش` | `markdown.inlinepatterns.DelimiterProcessor.search` | دالة |
 | `ماركداون_ينلينيباتيرنس_ديليميتير_بروسيسور_هاندل_طابق` | `markdown.inlinepatterns.DelimiterProcessor.handleMatch` | دالة |
-| `ماركداون_ينلينيباتيرنس_ديليميتير_بروسيسور_ينكريمينت_التالي_بوسيتيون` | `markdown.inlinepatterns.DelimiterProcessor.increment_next_position` | دالة |
 | `ماركداون_ينلينيباتيرنس_ديليميتير_ريسيت` | `markdown.inlinepatterns.Delimiter.reset` | دالة |
 | `ماركداون_ينلينيباتيرنس_ريفيرينك_ينلين_بروسيسور` | `markdown.inlinepatterns.ReferenceInlineProcessor` | دالة |
 | `ماركداون_ينلينيباتيرنس_ريفيرينك_ينلين_بروسيسور_ماك_تاج` | `markdown.inlinepatterns.ReferenceInlineProcessor.makeTag` | دالة |
