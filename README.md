@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة markdown للغة APL
 
 تحويل ماركداون إلى HTML. كلمات عربية للغة APL تلف حزمة Python الحقيقية `markdown`.
